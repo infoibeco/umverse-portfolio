@@ -150,7 +150,7 @@ teaserUrl: "https://youtu.be/x6d26p-IlQ0"
     title: "Romeo and Juliet Alpha",
     logline: "Juliet is an Alpha whose brain implant has enhanced reason at the expense of emotion, while Romeo is a Normal who lives entirely through his feelings; when the heirs of two rival political families fall in love, they flee both their parents and a deadly neurological virus.",
     imageUrl: "/romeo-juliet.png",
-    // teaserUrl: "https://youtu.be/xxxxxxxx", // 티저 완성되면 여기에 링크 추가
+    teaserUrl: "https://youtu.be/UQdY3jComrw",
   }, 
 {
     id: "hair",
@@ -235,6 +235,7 @@ teaserUrl: "https://youtu.be/x6d26p-IlQ0"
     title: "Trypophobia",
     logline: "When thousands of black holes suddenly appear across the streets of an overheated city, the terrified public rushes to seal them, but a researcher discovers that they are respiratory organs created by a dying planet struggling to breathe.",
     imageUrl: "/hole.png",
+    teaserUrl: "https://youtu.be/2HR1hWoIc7w",
   },
 
 
