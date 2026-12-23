@@ -16,11 +16,12 @@ export interface Concept {
 
 export const concepts: Concept[] = [
 {
-    id: "dispenser",
-    title: "The dispenser",
-    logline: "A boy raised in a peaceful town where animal slaughter has been abolished and meat comes from automated dispensers escapes across a forbidden forest after an air raid and witnesses exactly where the machines obtain their meat.",
-    imageUrl: "/dispenser.png",
-  },
+    id: "jellyfish",
+    title: "Jellyfish",
+    logline: "A lonely girl discovers a transparent creature that can transform into anything it consumes, and in her desperation to create the perfect companion, she murders the boy she loves and feeds him to it.",
+    imageUrl: "/jellyfish.png",
+    teaserUrl: "https://www.youtube.com/watch?v=G-Kho-FE9E8",
+  }, 
   {
     id: "amniotic",
     title: "Amniotic Rain",
@@ -164,12 +165,11 @@ teaserUrl: "https://youtu.be/x6d26p-IlQ0"
     teaserUrl: "https://youtu.be/nlyrQWql17E",
   },
 {
-    id: "jellyfish",
-    title: "Jellyfish",
-    logline: "A lonely girl discovers a transparent creature that can transform into anything it consumes, and in her desperation to create the perfect companion, she murders the boy she loves and feeds him to it.",
-    imageUrl: "/jellyfish.png",
-    teaserUrl: "https://www.youtube.com/watch?v=G-Kho-FE9E8",
-  }, 
+    id: "dispenser",
+    title: "The dispenser",
+    logline: "A boy raised in a peaceful town where animal slaughter has been abolished and meat comes from automated dispensers escapes across a forbidden forest after an air raid and witnesses exactly where the machines obtain their meat.",
+    imageUrl: "/dispenser.png",
+  },
  {
     id: "hero",
     title: "Hedgehog Man",
