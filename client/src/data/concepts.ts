@@ -15,13 +15,6 @@ export interface Concept {
 }
 
 export const concepts: Concept[] = [
-{
-    id: "jellyfish",
-    title: "Jellyfish",
-    logline: "A lonely girl discovers a transparent creature that can transform into anything it consumes, and in her desperation to create the perfect companion, she murders the boy she loves and feeds him to it.",
-    imageUrl: "/jellyfish.png",
-    teaserUrl: "https://www.youtube.com/watch?v=G-Kho-FE9E8",
-  }, 
   {
     id: "amniotic",
     title: "Amniotic Rain",
@@ -35,6 +28,34 @@ export const concepts: Concept[] = [
     logline: "In a society that diagnoses abnormal emotions through the color of chewing-gum bubbles, an emotionally deficient factory worker is confined to a state hospital—only to fall in love and produce a color so intense that he realizes the government is not treating illness, but erasing humanity.",
     imageUrl: "/emotion-gum.png?v=b504a46f",
     teaserUrl: "https://www.youtube.com/watch?v=2GJGXnF5nTY",
+  },
+{
+    id: "jellyfish",
+    title: "Jellyfish",
+    logline: "A lonely girl discovers a transparent creature that can transform into anything it consumes, and in her desperation to create the perfect companion, she murders the boy she loves and feeds him to it.",
+    imageUrl: "/jellyfish.png",
+    teaserUrl: "https://www.youtube.com/watch?v=G-Kho-FE9E8",
+  }, 
+  {
+    id: "noil",
+    title: "Noil",
+    logline: "The advanced alien beings known as Noil offer humans extraordinary intelligence in exchange for their sense of self. As they wait for humans to accept them willingly, social success and the preservation of one's identity become mutually exclusive choices.",
+    imageUrl: "/noil.png",
+    teaserUrl: "https://www.youtube.com/watch?v=UH24NWj2BcI",
+  },
+  {
+    id: "the-other-earthlings",
+    title: "The Other Earthlings",
+    logline: "Those who left Earth ten thousand years ago and preserved human civilization on Mars return to encounter another branch of humanity that remained on Earth and survived the threat of annihilation. After following such different paths, which of the two can truly call Earth home?",
+    imageUrl: "/the-other-earthlings.png",
+    teaserUrl: "https://www.youtube.com/watch?v=_PmXF6STc2w",
+  },
+{
+    id: "hole",
+    title: "Trypophobia",
+    logline: "When thousands of black holes suddenly appear across the streets of an overheated city, the terrified public rushes to seal them, but a researcher discovers that they are respiratory organs created by a dying planet struggling to breathe.",
+    imageUrl: "/hole.png",
+    teaserUrl: "https://youtu.be/2HR1hWoIc7w",
   },
   {
     id: "beyond-the-wall",
@@ -56,27 +77,6 @@ export const concepts: Concept[] = [
     logline: "Emil, a boy who has difficulty walking, is invited to the mysterious Griffon Hotel. There, among people whose imperfect bodies have grown wings, he finds himself longing for imperfection for the first time.",
     imageUrl: "/griffon-hotel.png?v=c58f88d8",
     teaserUrl: "https://www.youtube.com/watch?v=_woEUrx2etM",
-  },
-  {
-    id: "noil",
-    title: "Noil",
-    logline: "The advanced alien beings known as Noil offer humans extraordinary intelligence in exchange for their sense of self. As they wait for humans to accept them willingly, social success and the preservation of one's identity become mutually exclusive choices.",
-    imageUrl: "/noil.png",
-    teaserUrl: "https://www.youtube.com/watch?v=UH24NWj2BcI",
-  },
-  {
-    id: "the-other-earthlings",
-    title: "The Other Earthlings",
-    logline: "Those who left Earth ten thousand years ago and preserved human civilization on Mars return to encounter another branch of humanity that remained on Earth and survived the threat of annihilation. After following such different paths, which of the two can truly call Earth home?",
-    imageUrl: "/the-other-earthlings.png",
-    teaserUrl: "https://www.youtube.com/watch?v=_PmXF6STc2w",
-  },
-  {
-    id: "a-wheel",
-    title: "A Wheel in the Air",
-    logline: "In a society where people perform work that serves no real purpose, a teenage boy declares that he will no longer work. His father's defense of labor clashes with his refusal to do meaningless tasks, unsettling the way of life their family has always taken for granted.",
-    imageUrl: "/a-wheel.png",
-    teaserUrl: "https://www.youtube.com/watch?v=s81A2ZKj0Ns",
   },
   {
     id: "social-balance-unit",
@@ -294,12 +294,12 @@ teaserUrl: "https://youtu.be/x6d26p-IlQ0"
     logline: "Ten years after a stranger in a Hong Kong nightclub mistakes her for another woman and kisses her, a woman unexpectedly meets him again and becomes obsessed with discovering whether the desire preserved in her memory can survive a real relationship",
     imageUrl: "/memory.png",
   },
-{
-    id: "hole",
-    title: "Trypophobia",
-    logline: "When thousands of black holes suddenly appear across the streets of an overheated city, the terrified public rushes to seal them, but a researcher discovers that they are respiratory organs created by a dying planet struggling to breathe.",
-    imageUrl: "/hole.png",
-    teaserUrl: "https://youtu.be/2HR1hWoIc7w",
+  {
+    id: "a-wheel",
+    title: "A Wheel in the Air",
+    logline: "In a society where people perform work that serves no real purpose, a teenage boy declares that he will no longer work. His father's defense of labor clashes with his refusal to do meaningless tasks, unsettling the way of life their family has always taken for granted.",
+    imageUrl: "/a-wheel.png",
+    teaserUrl: "https://www.youtube.com/watch?v=s81A2ZKj0Ns",
   },
 
 
