@@ -36,12 +36,12 @@ export const concepts: Concept[] = [
     imageUrl: "/jellyfish.png",
     teaserUrl: "https://www.youtube.com/watch?v=G-Kho-FE9E8",
   }, 
-  {
-    id: "noil",
-    title: "Noil",
-    logline: "The advanced alien beings known as Noil offer humans extraordinary intelligence in exchange for their sense of self. As they wait for humans to accept them willingly, social success and the preservation of one's identity become mutually exclusive choices.",
-    imageUrl: "/noil.png",
-    teaserUrl: "https://www.youtube.com/watch?v=UH24NWj2BcI",
+{
+    id: "hole",
+    title: "Trypophobia",
+    logline: "When thousands of black holes suddenly appear across the streets of an overheated city, the terrified public rushes to seal them, but a researcher discovers that they are respiratory organs created by a dying planet struggling to breathe.",
+    imageUrl: "/hole.png",
+    teaserUrl: "https://youtu.be/2HR1hWoIc7w",
   },
   {
     id: "the-other-earthlings",
@@ -50,12 +50,12 @@ export const concepts: Concept[] = [
     imageUrl: "/the-other-earthlings.png",
     teaserUrl: "https://www.youtube.com/watch?v=_PmXF6STc2w",
   },
-{
-    id: "hole",
-    title: "Trypophobia",
-    logline: "When thousands of black holes suddenly appear across the streets of an overheated city, the terrified public rushes to seal them, but a researcher discovers that they are respiratory organs created by a dying planet struggling to breathe.",
-    imageUrl: "/hole.png",
-    teaserUrl: "https://youtu.be/2HR1hWoIc7w",
+  {
+    id: "noil",
+    title: "Noil",
+    logline: "The advanced alien beings known as Noil offer humans extraordinary intelligence in exchange for their sense of self. As they wait for humans to accept them willingly, social success and the preservation of one's identity become mutually exclusive choices.",
+    imageUrl: "/noil.png",
+    teaserUrl: "https://www.youtube.com/watch?v=UH24NWj2BcI",
   },
   {
     id: "beyond-the-wall",
