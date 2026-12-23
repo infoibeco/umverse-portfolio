@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/films",
+      "destination": "/index.html"
+    }
+  ]
+}
