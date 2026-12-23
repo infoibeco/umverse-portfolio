@@ -87,7 +87,7 @@ export default function Films() {
         animate="show"
         className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-24 md:gap-y-32"
       >
-        {films?.map((film) => (
+        {films.filter((film) => film.slug !== "emotion-gum").map((film) => (
           <motion.article 
             key={film.id} 
             variants={item}

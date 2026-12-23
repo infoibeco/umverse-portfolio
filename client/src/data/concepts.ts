@@ -210,11 +210,12 @@ teaserUrl: "https://youtu.be/x6d26p-IlQ0"
 
 
 
-{
-    id: "pyramid",
-    title: "Time Pyramid",
-    logline: "In a society where the wealthy live in a pyramid above the clouds where time passes more slowly, a poor con artist infiltrates the elite world to destroy a powerful woman—only to discover that she is the mother who abandoned him and has barely aged since.",
-    imageUrl: "/pyramid.png",
+ {
+    id: "jack",
+    title: "Jack and the Bean Sprout",
+    logline: "Jack, an impoverished dawn-delivery driver, climbs a giant bean sprout into the land of giants and befriends one of its inhabitants, but when he learns that humans are considered luxury ingredients for the king’s birthday feast, he must escape before he is served.",
+    imageUrl: "/jack.png",
+    teaserUrl: "https://www.youtube.com/watch?v=2MFE_qdAuGA",
   },
 {
     id: "hair",
@@ -258,12 +259,11 @@ teaserUrl: "https://youtu.be/x6d26p-IlQ0"
 
 
 
- {
-    id: "jack",
-    title: "Jack and the Bean Sprout",
-    logline: "Jack, an impoverished dawn-delivery driver, climbs a giant bean sprout into the land of giants and befriends one of its inhabitants, but when he learns that humans are considered luxury ingredients for the king’s birthday feast, he must escape before he is served.",
-    imageUrl: "/jack.png",
-    teaserUrl: "https://www.youtube.com/watch?v=2MFE_qdAuGA",
+{
+    id: "pyramid",
+    title: "Time Pyramid",
+    logline: "In a society where the wealthy live in a pyramid above the clouds where time passes more slowly, a poor con artist infiltrates the elite world to destroy a powerful woman—only to discover that she is the mother who abandoned him and has barely aged since.",
+    imageUrl: "/pyramid.png",
   },
 {
     id: "langsa",
