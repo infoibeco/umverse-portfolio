@@ -183,16 +183,18 @@ teaserUrl: "https://youtu.be/x6d26p-IlQ0"
 
 
 {
-    id: "pyramid",
-    title: "Time Pyramid",
-    logline: "In a society where the wealthy live in a pyramid above the clouds where time passes more slowly, a poor con artist infiltrates the elite world to destroy a powerful woman—only to discover that she is the mother who abandoned him and has barely aged since.",
-    imageUrl: "/pyramid.png",
-  },
-{
-    id: "dart",
-    title: "The Fortune Dart",
-    logline: "A boy wins the future of a magician in a mysterious dart game where every balloon contains a possible career, but after adults convince him to choose a safer life, he returns years later to reclaim his dream and discovers that the game can no longer be seen by grown-ups.",
-    imageUrl: "/dart.png",
+    id: "romeo-juliet",
+    title: "Romeo and Juliet Alpha",
+    logline: "Juliet is an Alpha whose brain implant has enhanced reason at the expense of emotion, while Romeo is a Normal who lives entirely through his feelings; when the heirs of two rival political families fall in love, they flee both their parents and a deadly neurological virus.",
+    imageUrl: "/romeo-juliet.png",
+    teaserUrl: "https://youtu.be/UQdY3jComrw",
+  }, 
+ {
+    id: "monkey",
+    title: "APEX",
+    logline: "A man awakens in the savanna to discover that he has become a monkey with a spectacular red backside, and after surviving the violent hierarchy of the wild, he returns to his human body carrying physical evidence that the transformation was not a dream.",
+    imageUrl: "/monkey.png",
+    teaserUrl: "https://www.youtube.com/watch?v=UyN9REJ0Qc8",
   },
 {
     id: "grape",
@@ -209,24 +211,22 @@ teaserUrl: "https://youtu.be/x6d26p-IlQ0"
 
 
 {
-    id: "romeo-juliet",
-    title: "Romeo and Juliet Alpha",
-    logline: "Juliet is an Alpha whose brain implant has enhanced reason at the expense of emotion, while Romeo is a Normal who lives entirely through his feelings; when the heirs of two rival political families fall in love, they flee both their parents and a deadly neurological virus.",
-    imageUrl: "/romeo-juliet.png",
-    teaserUrl: "https://youtu.be/UQdY3jComrw",
-  }, 
+    id: "pyramid",
+    title: "Time Pyramid",
+    logline: "In a society where the wealthy live in a pyramid above the clouds where time passes more slowly, a poor con artist infiltrates the elite world to destroy a powerful woman—only to discover that she is the mother who abandoned him and has barely aged since.",
+    imageUrl: "/pyramid.png",
+  },
 {
     id: "hair",
     title: "Begging Hair",
     logline: "A woman undergoing an experimental treatment for hair loss grows beautiful living hair that feeds on blood, and the more desperately she tries to preserve her appearance, the more her hair evolves into an independent predator.",
     imageUrl: "/hair.png",
   },
- {
-    id: "monkey",
-    title: "The Dazzling Rear",
-    logline: "A man awakens in the savanna to discover that he has become a monkey with a spectacular red backside, and after surviving the violent hierarchy of the wild, he returns to his human body carrying physical evidence that the transformation was not a dream.",
-    imageUrl: "/monkey.png",
-    teaserUrl: "https://www.youtube.com/watch?v=UyN9REJ0Qc8",
+{
+    id: "dart",
+    title: "The Fortune Dart",
+    logline: "A boy wins the future of a magician in a mysterious dart game where every balloon contains a possible career, but after adults convince him to choose a safer life, he returns years later to reclaim his dream and discovers that the game can no longer be seen by grown-ups.",
+    imageUrl: "/dart.png",
   },
 
 
