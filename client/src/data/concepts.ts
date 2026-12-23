@@ -15,6 +15,26 @@ export interface Concept {
 }
 
 export const concepts: Concept[] = [
+{
+    id: "dispenser",
+    title: "The dispenser",
+    logline: "A boy raised in a peaceful town where animal slaughter has been abolished and meat comes from automated dispensers escapes across a forbidden forest after an air raid and witnesses exactly where the machines obtain their meat.",
+    imageUrl: "/dispenser.png",
+  },
+  {
+    id: "amniotic",
+    title: "Amniotic Rain",
+    logline: "In a world where babies fall from the sky and are raised by the state as numbers, a young man classified as a dangerous dissident attempts to escape execution—until the rain stops and a government that has always calculated the value of human life is forced to change its rules.",
+    imageUrl: "/amniotic.png",
+    teaserUrl: "https://www.youtube.com/watch?v=xgSlNwn7F3Y",
+  },
+  {
+    id: "emotion-gum",
+    title: "The Gum",
+    logline: "In a society that diagnoses abnormal emotions through the color of chewing-gum bubbles, an emotionally deficient factory worker is confined to a state hospital—only to fall in love and produce a color so intense that he realizes the government is not treating illness, but erasing humanity.",
+    imageUrl: "/emotion-gum.png",
+    teaserUrl: "https://www.youtube.com/watch?v=2GJGXnF5nTY",
+  },
   {
     id: "beyond-the-wall",
     title: "Beyond the Wall",
@@ -334,26 +354,6 @@ teaserUrl: "https://youtu.be/x6d26p-IlQ0"
 
 
 
-{
-    id: "dispenser",
-    title: "The dispenser",
-    logline: "A boy raised in a peaceful town where animal slaughter has been abolished and meat comes from automated dispensers escapes across a forbidden forest after an air raid and witnesses exactly where the machines obtain their meat.",
-    imageUrl: "/dispenser.png",
-  },
-  {
-    id: "amniotic",
-    title: "Amniotic Rain",
-    logline: "In a world where babies fall from the sky and are raised by the state as numbers, a young man classified as a dangerous dissident attempts to escape execution—until the rain stops and a government that has always calculated the value of human life is forced to change its rules.",
-    imageUrl: "/amniotic.png",
-    teaserUrl: "https://www.youtube.com/watch?v=xgSlNwn7F3Y",
-  },
-  {
-    id: "emotion-gum",
-    title: "The Gum",
-    logline: "In a society that diagnoses abnormal emotions through the color of chewing-gum bubbles, an emotionally deficient factory worker is confined to a state hospital—only to fall in love and produce a color so intense that he realizes the government is not treating illness, but erasing humanity.",
-    imageUrl: "/emotion-gum.png",
-    teaserUrl: "https://www.youtube.com/watch?v=2GJGXnF5nTY",
-  },
  
 
 
