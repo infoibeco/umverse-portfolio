@@ -53,7 +53,7 @@ export const concepts: Concept[] = [
     id: "griffon-hotel",
     title: "Griffon Hotel",
     logline: "",
-    imageUrl: "/griffon-hotel.png",
+    imageUrl: "/griffon-hotel.png?v=c58f88d8",
     teaserUrl: "https://www.youtube.com/watch?v=_woEUrx2etM",
   },
   {
