@@ -25,14 +25,14 @@ export const concepts: Concept[] = [
     id: "amniotic",
     title: "Amniotic Rain",
     logline: "In a world where babies fall from the sky and are raised by the state as numbers, a young man classified as a dangerous dissident attempts to escape execution—until the rain stops and a government that has always calculated the value of human life is forced to change its rules.",
-    imageUrl: "/amniotic.png",
+    imageUrl: "/amniotic.png?v=174c5e35",
     teaserUrl: "https://www.youtube.com/watch?v=xgSlNwn7F3Y",
   },
   {
     id: "emotion-gum",
     title: "The Gum",
     logline: "In a society that diagnoses abnormal emotions through the color of chewing-gum bubbles, an emotionally deficient factory worker is confined to a state hospital—only to fall in love and produce a color so intense that he realizes the government is not treating illness, but erasing humanity.",
-    imageUrl: "/emotion-gum.png",
+    imageUrl: "/emotion-gum.png?v=b504a46f",
     teaserUrl: "https://www.youtube.com/watch?v=2GJGXnF5nTY",
   },
   {
