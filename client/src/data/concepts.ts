@@ -106,7 +106,7 @@ teaserUrl: "https://youtu.be/x6d26p-IlQ0"
     title: "Jellyfish",
     logline: "A lonely girl discovers a transparent creature that can transform into anything it consumes, and in her desperation to create the perfect companion, she murders the boy she loves and feeds him to it.",
     imageUrl: "/jellyfish.png",
-    // teaserUrl: "https://youtu.be/xxxxxxxx", // 티저 완성되면 여기에 링크 추가
+    teaserUrl: "https://www.youtube.com/watch?v=G-Kho-FE9E8",
   }, 
  {
     id: "hero",
